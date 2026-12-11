@@ -1,12 +1,12 @@
 {
   "domain": "alexa_exposer",
   "name": "Alexa Exposer",
-  "codeowners": ["@TUOUTENTE"],
+  "codeowners": ["@Akusky"],
   "dependencies": ["http", "panel_custom", "websocket_api"],
-  "documentation": "https://github.com/TUOUTENTE/alexa_exposer",
+  "documentation": "https://github.com/Akusky/alexa_exposer",
   "integration_type": "service",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/TUOUTENTE/alexa_exposer/issues",
+  "issue_tracker": "https://github.com/Akusky/alexa_exposer/issues",
   "requirements": [],
   "version": "0.3.1"
 }
