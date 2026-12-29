@@ -24,7 +24,7 @@ Progetto non ufficiale, non affiliato ad Amazon né a Home Assistant.
 
 ### HACS (repository personalizzato)
 
-1. HACS → ⋮ → *Repository personalizzati* → aggiungi `https://github.com/TUOUTENTE/alexa_exposer`, categoria *Integrazione*.
+1. HACS → ⋮ → *Repository personalizzati* → aggiungi `https://github.com/Akusky/alexa_exposer`, categoria *Integrazione*.
 2. Installa **Alexa Exposer** e riavvia Home Assistant.
 
 ### Manuale
